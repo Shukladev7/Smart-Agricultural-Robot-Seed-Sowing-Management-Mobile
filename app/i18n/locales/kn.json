@@ -1,0 +1,85 @@
+{
+  "common": {
+    "select": "ಆಯ್ಕೆ ಮಾಡಿ",
+    "confirm": "ದೃಢೀಕರಿಸಿ",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "save": "ಉಳಿಸಿ",
+    "loading": "ಲೋಡ್ ಆಗುತ್ತಿದೆ...",
+    "error": "ದೋಷ",
+    "success": "ಯಶಸ್ಸು",
+    "welcome": "ಸ್ವಾಗತ"
+  },
+  "setup": {
+    "title": "ಕ್ಷ್ಯಪ್",
+    "welcome_message": "ರೈತ ಗಾರು,\nಸ್ವಾಗತ",
+    "soil_type_label": "ನಿಮ್ಮ ಬಳಿ ಯಾವ ರೀತಿಯ ಮಣ್ಣು ಇದೆ?",
+    "crop_type_label": "ನೀವು ಯಾವ ಬೆಳೆ ಬೆಳೆಯುತ್ತಿದ್ದೀರಿ?",
+    "planting_depth_label": "ಸರಾಸರಿ ಬಿತ್ತನೆ ಆಳ (ಸೆಂ.ಮೀ)",
+    "plant_spacing_label": "ಸರಾಸರಿ ಸಸ್ಯ ಅಂತರ (ಸೆಂ.ಮೀ)",
+    "setup_success": "✅ ಸೆಟಪ್ ಯಶಸ್ವಿಯಾಗಿ ಪೂರ್ಣಗೊಂಡಿತು!",
+    "soil_types": {
+      "alluvial": "ಮೆಕ್ಕಲು ಮಣ್ಣು",
+      "sandy": "ಮರಳು ಮಣ್ಣು",
+      "clay": "ಜೇಡಿಮಣ್ಣು",
+      "loamy": "ಮಿಶ್ರ ಮಣ್ಣು",
+      "silt": "ಕೆಸರು ಮಣ್ಣು"
+    },
+    "crops": {
+      "wheat": "ಗೋಧಿ",
+      "pea": "ಬಟಾಣಿ",
+      "gram": "ಕಡಲೆ",
+      "maize": "ಜೋಳ",
+      "soybean": "ಸೋಯಾಬೀನ್"
+    }
+  },
+  "home": {
+    "title": "ಡ್ಯಾಷ್‌ಬೋರ್ಡ್",
+    "weather": "ಹವಾಮಾನ",
+    "forecast": "ಮುನ್ಸೂಚನೆ",
+    "field_status": "ಹೊಲದ ಸ್ಥಿತಿ",
+    "yield_prediction": "ಇಳುವರಿ ಮುನ್ಸೂಚನೆ",
+    "autonomous_mode": "ಸ್ವಯಂಚಾಲಿತ ಮೋಡ್",
+    "field_control": "ಹೊಲ ನಿಯಂತ್ರಣ",
+    "gps_recorder": "ಜಿಪಿಎಸ್ ರೆಕಾರ್ಡರ್",
+    "work_progress": "ಕೆಲಸದ ಪ್ರಗತಿ",
+    "battery_status": "ಬ್ಯಾಟರಿ ಸ್ಥಿತಿ",
+    "estimated_yield": "ಅಂದಾಜಿಸಿದ ಇಳುವರಿ",
+    "seed_remaining": "ಬೀಜ ಉಳಿದಿದೆ",
+    "current_weather": "ಸದ್ಯದ ಹವಾಮಾನ",
+    "weather_forecast": "ಹವಾಮಾನ ಮುನ್ಸೂಚನೆ",
+    "feels_like": "ಅನಿಸುತ್ತದೆ",
+    "humidity": "ಆರ್ದ್ರತೆ",
+    "wind": "ಗಾಳಿ",
+    "visibility": "ದೃಶ್ಯತೆ",
+    "sunrise": "ಸೂರ್ಯೋದಯ",
+    "sunset": "ಸೂರ್ಯಾಸ್ತ",
+    "mark_coordinates": "ನಿರ್ದೇಶಾಂಕಗಳನ್ನು ಗುರುತಿಸಿ"
+  },
+  "navigation": {
+    "home": "ಮುಖಪುಟ",
+    "notifications": "ಅಧಿಸೂಚನೆಗಳು",
+    "account": "ಖಾತೆ"
+  },
+  "account": {
+    "title": "ಖಾತೆ",
+    "language": "ಭಾಷೆ",
+    "settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+    "profile": "ಪ್ರೊಫೈಲ್",
+    "name": "ಹೆಸರು",
+    "location": "ಸ್ಥಳ",
+    "robot_model": "ರೋಬೋಟ್ ಮಾಡಲ್",
+    "customer_care": "ಗ್ರಾಹಕ ಸೇವೆ",
+    "email": "ಇಮೆಯಿಲ್",
+    "crops": "ಬೆಳೆಗಳು",
+    "control_mode": "ನಿಯಂತ್ರಣ ಮೋಡ್",
+    "reset_setup": "ಸೆಟಪ್ ರೀಸೆಟ್ ಮಾಡಿ"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी (Hindi)",
+    "ta": "தமிழ் (Tamil)",
+    "te": "తెలుగు (Telugu)",
+    "kn": "ಕನ್ನಡ (Kannada)",
+    "ml": "മലയാളം (Malayalam)"
+  }
+}

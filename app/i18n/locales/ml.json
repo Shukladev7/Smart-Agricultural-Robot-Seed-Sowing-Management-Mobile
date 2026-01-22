@@ -1,0 +1,85 @@
+{
+  "common": {
+    "select": "തിരഞ്ഞെടുക്കുക",
+    "confirm": "സ്ഥിരീകരിക്കുക",
+    "cancel": "റദ്ദാക്കുക",
+    "save": "സേവ് ചെയ്യുക",
+    "loading": "ലോഡ് ചെയ്യുന്നു...",
+    "error": "പിശക്",
+    "success": "വിജയം",
+    "welcome": "സ്വാഗതം"
+  },
+  "setup": {
+    "title": "ക്ഷ്യപ്",
+    "welcome_message": "കർഷകരേ,\nസ്വാഗതം",
+    "soil_type_label": "നിങ്ങളുടെ പക്കൽ ഏത് തരം മണ്ണാണ്?",
+    "crop_type_label": "നിങ്ങൾ ഏത് വിളയാണ് നടുന്നത്?",
+    "planting_depth_label": "ശരാശരി നടീൽ ആഴം (സെ.മീ)",
+    "plant_spacing_label": "ശരാശരി ചെടി അകലം (സെ.മീ)",
+    "setup_success": "✅ സെറ്റപ്പ് വിജയകരമായി പൂർത്തിയായി!",
+    "soil_types": {
+      "alluvial": "വെള്ളപ്പൊക്ക മണ്ണ്",
+      "sandy": "മണൽ മണ്ണ്",
+      "clay": "കളിമണ്ണ്",
+      "loamy": "മിശ്ര മണ്ണ്",
+      "silt": "ചെളി മണ്ണ്"
+    },
+    "crops": {
+      "wheat": "ഗോതമ്പ്",
+      "pea": "പയർ",
+      "gram": "കടല",
+      "maize": "ചോളം",
+      "soybean": "സോയാബീൻ"
+    }
+  },
+  "home": {
+    "title": "ഡാഷ്ബോർഡ്",
+    "weather": "കാലാവസ്ഥ",
+    "forecast": "പ്രവചനം",
+    "field_status": "വയൽ സ്ഥിതി",
+    "yield_prediction": "വിളവ പ്രവചനം",
+    "autonomous_mode": "സ്വയംപ്രവർത്തന മോഡ്",
+    "field_control": "വയൽ നിയന്ത്രണം",
+    "gps_recorder": "ജിപിഎസ് രെക്കോർഡർ",
+    "work_progress": "വേലയുടെ പ്രഗതി",
+    "battery_status": "ബാറ്ററി സ്ഥിതി",
+    "estimated_yield": "പ്രതീക്ഷിച്ച വിളവ",
+    "seed_remaining": "വിത്ത് മീതം",
+    "current_weather": "നിലവിലെ കാലാവസ്ഥ",
+    "weather_forecast": "കാലാവസ്ഥ പ്രവചനം",
+    "feels_like": "തോന്നുന്നത്",
+    "humidity": "ആർദ്രത",
+    "wind": "കാറ്റ്",
+    "visibility": "ദൃശ്യത",
+    "sunrise": "സൂര്യോദയം",
+    "sunset": "സൂര്യാസ്തമയം",
+    "mark_coordinates": "കോർഡിനേറ്റ്സ് അടയാളപ്പെടുത്തുക"
+  },
+  "navigation": {
+    "home": "ഹോം",
+    "notifications": "അറിയിപ്പുകൾ",
+    "account": "അക്കൗണ്ട്"
+  },
+  "account": {
+    "title": "അക്കൗണ്ട്",
+    "language": "ഭാഷ",
+    "settings": "സെറ്റിംഗ്സ്",
+    "profile": "പ്രൊഫൈൽ",
+    "name": "പേര്",
+    "location": "സ്ഥലം",
+    "robot_model": "രോബോട്ട് മോഡൽ",
+    "customer_care": "കസ്റ്റമർ കേയർ",
+    "email": "ഇമെയിൽ",
+    "crops": "വിളകള്‍",
+    "control_mode": "നിയന്ത്രണ മോഡ്",
+    "reset_setup": "സെറ്റപ്പ് രീസെറ്റ് ചെയ്യുക"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी (Hindi)",
+    "ta": "தமிழ் (Tamil)",
+    "te": "తెలుగు (Telugu)",
+    "kn": "ಕನ್ನಡ (Kannada)",
+    "ml": "മലയാളം (Malayalam)"
+  }
+}

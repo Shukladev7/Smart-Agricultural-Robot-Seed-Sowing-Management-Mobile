@@ -1,0 +1,85 @@
+{
+  "common": {
+    "select": "चुनें",
+    "confirm": "पुष्टि करें",
+    "cancel": "रद्द करें",
+    "save": "सहेजें",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "welcome": "स्वागत है"
+  },
+  "setup": {
+    "title": "कश्यप",
+    "welcome_message": "किसान जी,\nस्वागत है",
+    "soil_type_label": "आपके पास किस प्रकार की मिट्टी है?",
+    "crop_type_label": "आप कौन सी फसल बो रहे हैं?",
+    "planting_depth_label": "औसत बोआई गहराई (सेमी)",
+    "plant_spacing_label": "औसत पौधों की दूरी (सेमी)",
+    "setup_success": "✅ सेटअप सफल रहा!",
+    "soil_types": {
+      "alluvial": "पलल्व मिट्टी",
+      "sandy": "रेतीली मिट्टी",
+      "clay": "काली मिट्टी",
+      "loamy": "दोमट मिट्टी",
+      "silt": "गाद मिट्टी"
+    },
+    "crops": {
+      "wheat": "गेहूं",
+      "pea": "मटर",
+      "gram": "चना",
+      "maize": "मक्का",
+      "soybean": "सोयाबीन"
+    }
+  },
+  "home": {
+    "title": "डैशबोर्ड",
+    "weather": "मौसम",
+    "forecast": "पूर्वानुमान",
+    "field_status": "खेत की स्थिति",
+    "yield_prediction": "उत्पादन पूर्वानुमान",
+    "autonomous_mode": "स्वचालित मोड",
+    "field_control": "खेत नियंत्रण",
+    "gps_recorder": "जीपीएस रिकॉर्डर",
+    "work_progress": "कार्य की प्रगति",
+    "battery_status": "बैटरी स्टेट",
+    "estimated_yield": "अनुमानित उपज",
+    "seed_remaining": "बीज शेष",
+    "current_weather": "वर्तमान मौसम",
+    "weather_forecast": "मौसम पूर्वानुमान",
+    "feels_like": "महसूस होता है",
+    "humidity": "आर्द्रता",
+    "wind": "हवा",
+    "visibility": "दृश्यता",
+    "sunrise": "सूर्योदय",
+    "sunset": "सूर्यास्त",
+    "mark_coordinates": "निर्देशांक चिह्नित करें"
+  },
+  "navigation": {
+    "home": "होम",
+    "notifications": "सूचनाएं",
+    "account": "खाता"
+  },
+  "account": {
+    "title": "खाता",
+    "language": "भाषा",
+    "settings": "सेटिंग्स",
+    "profile": "प्रोफाइल",
+    "name": "नाम",
+    "location": "स्थान",
+    "robot_model": "रोबोट मॉडल",
+    "customer_care": "ग्राहक सेवा",
+    "email": "ईमेल",
+    "crops": "फसलें",
+    "control_mode": "नियंत्रण मोड",
+    "reset_setup": "सेटअप रीसेट करें"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी (Hindi)",
+    "ta": "தமிழ் (Tamil)",
+    "te": "తెలుగు (Telugu)",
+    "kn": "ಕನ್ನಡ (Kannada)",
+    "ml": "മലയാളം (Malayalam)"
+  }
+}

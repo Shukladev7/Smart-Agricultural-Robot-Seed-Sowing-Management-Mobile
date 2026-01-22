@@ -1,0 +1,85 @@
+{
+  "common": {
+    "select": "தேர்ந்தெடுக்கவும்",
+    "confirm": "உறுதிப்படுத்தவும்",
+    "cancel": "ரத்து செய்யவும்",
+    "save": "சேமிக்கவும்",
+    "loading": "ஏற்றுகிறது...",
+    "error": "பிழை",
+    "success": "வெற்றி",
+    "welcome": "வரவேற்கிறோம்"
+  },
+  "setup": {
+    "title": "க்ஷ்யப்",
+    "welcome_message": "விவசாயி அவர்களே,\nவரவேற்கிறோம்",
+    "soil_type_label": "உங்களிடம் எந்த வகையான மண் உள்ளது?",
+    "crop_type_label": "நீங்கள் எந்த பயிரை விதைக்கிறீர்கள்?",
+    "planting_depth_label": "சராசரி விதைப்பு ஆழம் (செ.மீ)",
+    "plant_spacing_label": "சராசரி செடி இடைவெளி (செ.மீ)",
+    "setup_success": "✅ அமைப்பு வெற்றிகரமாக முடிந்தது!",
+    "soil_types": {
+      "alluvial": "வண்டல் மண்",
+      "sandy": "மணல் மண்",
+      "clay": "களிமண்",
+      "loamy": "கலப்பு மண்",
+      "silt": "சேற்று மண்"
+    },
+    "crops": {
+      "wheat": "கோதுமை",
+      "pea": "பட்டாணி",
+      "gram": "கடலை",
+      "maize": "சோளம்",
+      "soybean": "சோயாபீன்"
+    }
+  },
+  "home": {
+    "title": "டாஷ்போர்டு",
+    "weather": "வானிலை",
+    "forecast": "முன்னறிவிப்பு",
+    "field_status": "வயல் நிலை",
+    "yield_prediction": "விளைச்சல் முன்னறிவிப்பு",
+    "autonomous_mode": "தன்னியக்க முறை",
+    "field_control": "வயல் கட்டுப்பாடு",
+    "gps_recorder": "ஜிபிஎஸ் ரெக்கார்டர்",
+    "work_progress": "வேலை முன்னேற்றம்",
+    "battery_status": "பேட்டரி நிலை",
+    "estimated_yield": "மதிப்பிடப்பட்ட விளைச்சல்",
+    "seed_remaining": "விதை மீதம்",
+    "current_weather": "தற்போதைய வானிலை",
+    "weather_forecast": "வானிலை முன்னறிவிப்பு",
+    "feels_like": "உணர்வு",
+    "humidity": "ஈரப்பதம்",
+    "wind": "காற்று",
+    "visibility": "தெரிவுநிலை",
+    "sunrise": "சூரிய உதயம்",
+    "sunset": "சூரிய அஸ்தமனம்",
+    "mark_coordinates": "ஆயத்தொலைவுகளை குறிக்கவும்"
+  },
+  "navigation": {
+    "home": "முகப்பு",
+    "notifications": "அறிவிப்புகள்",
+    "account": "கணக்கு"
+  },
+  "account": {
+    "title": "கணக்கு",
+    "language": "மொழி",
+    "settings": "அமைப்புகள்",
+    "profile": "சுயவிவரம்",
+    "name": "பெயர்",
+    "location": "இடம்",
+    "robot_model": "ரோபோ மாதிரி",
+    "customer_care": "வாடிக்கையாளர் சேவை",
+    "email": "மின்னஞ்சல்",
+    "crops": "பயிர்கள்",
+    "control_mode": "கட்டுப்பாட்டு முறை",
+    "reset_setup": "அமைப்பை மீட்டமை"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी (Hindi)",
+    "ta": "தமிழ் (Tamil)",
+    "te": "తెలుగు (Telugu)",
+    "kn": "ಕನ್ನಡ (Kannada)",
+    "ml": "മലയാളം (Malayalam)"
+  }
+}

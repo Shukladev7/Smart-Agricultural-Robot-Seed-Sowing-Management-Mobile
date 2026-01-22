@@ -1,0 +1,85 @@
+{
+  "common": {
+    "select": "ఎంచుకోండి",
+    "confirm": "నిర్ధారించండి",
+    "cancel": "రద్దు చేయండి",
+    "save": "సేవ్ చేయండి",
+    "loading": "లోడ్ అవుతోంది...",
+    "error": "లోపం",
+    "success": "విజయం",
+    "welcome": "స్వాగతం"
+  },
+  "setup": {
+    "title": "క్ష్యప్",
+    "welcome_message": "రైతు గారు,\nస్వాగతం",
+    "soil_type_label": "మీ దగ్గర ఎలాంటి మట్టి ఉంది?",
+    "crop_type_label": "మీరు ఏ పంట వేస్తున్నారు?",
+    "planting_depth_label": "సగటు విత్తన లోతు (సెం.మీ)",
+    "plant_spacing_label": "సగటు మొక్కల మధ్య దూరం (సెం.మీ)",
+    "setup_success": "✅ సెటప్ విజయవంతంగా పూర్తయింది!",
+    "soil_types": {
+      "alluvial": "వరద మట్టి",
+      "sandy": "ఇసుక మట్టి",
+      "clay": "బంకమట్టి",
+      "loamy": "మిశ్రమ మట్టి",
+      "silt": "బురద మట్టి"
+    },
+    "crops": {
+      "wheat": "గోధుమలు",
+      "pea": "బఠానీలు",
+      "gram": "శనగలు",
+      "maize": "మొక్కజొన్న",
+      "soybean": "సోయాబీన్"
+    }
+  },
+  "home": {
+    "title": "డాష్‌బోర్డ్",
+    "weather": "వాతావరణం",
+    "forecast": "అంచనా",
+    "field_status": "పొలం స్థితి",
+    "yield_prediction": "దిగుబడి అంచనా",
+    "autonomous_mode": "స్వయంచాలక మోడ్",
+    "field_control": "పొలం నియంత్రణ",
+    "gps_recorder": "జిపిఎస్ రికార్డర్",
+    "work_progress": "పని ప్రగతి",
+    "battery_status": "బాటరీ స్థితి",
+    "estimated_yield": "అందాజు దిగుబడి",
+    "seed_remaining": "బీజాలు మిగిలినవి",
+    "current_weather": "ప్రస్తుత వాతావరణం",
+    "weather_forecast": "వాతావరణ అంచనా",
+    "feels_like": "అనిపిస్తుంది",
+    "humidity": "తేమ",
+    "wind": "గాళి",
+    "visibility": "దృశ్యత",
+    "sunrise": "సూర్యోదయం",
+    "sunset": "సూర్యాస్తమయం",
+    "mark_coordinates": "నిర్దేశాంకాలను గుర్తించండి"
+  },
+  "navigation": {
+    "home": "హోమ్",
+    "notifications": "నోటిఫికేషన్లు",
+    "account": "ఖాతా"
+  },
+  "account": {
+    "title": "ఖాతా",
+    "language": "భాష",
+    "settings": "సెట్టింగ్స్",
+    "profile": "ప్రొఫైల్",
+    "name": "పేరు",
+    "location": "స్థలం",
+    "robot_model": "రోబోట్ మాడల్",
+    "customer_care": "గ్రాహక సేవ",
+    "email": "ఇమెయిల్",
+    "crops": "పంటలు",
+    "control_mode": "నియంత్రణ మోడ్",
+    "reset_setup": "సెటప్ రీసెట్ చేయండి"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी (Hindi)",
+    "ta": "தமிழ் (Tamil)",
+    "te": "తెలుగు (Telugu)",
+    "kn": "ಕನ್ನಡ (Kannada)",
+    "ml": "മലയാളം (Malayalam)"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "common": {
+    "select": "Select",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "save": "Save",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "welcome": "Welcome"
+  },
+  "setup": {
+    "title": "Kshyap",
+    "welcome_message": "Kisan ji,\nWelcome",
+    "soil_type_label": "What type of soil do you have?",
+    "crop_type_label": "Which crop are you planting?",
+    "planting_depth_label": "Average planting depth (cm)",
+    "plant_spacing_label": "Average plant spacing (cm)",
+    "setup_success": "✅ Setup successful!",
+    "soil_types": {
+      "alluvial": "Alluvial",
+      "sandy": "Sandy",
+      "clay": "Clay",
+      "loamy": "Loamy",
+      "silt": "Silt"
+    },
+    "crops": {
+      "wheat": "Wheat",
+      "pea": "Pea",
+      "gram": "Gram",
+      "maize": "Maize",
+      "soybean": "Soybean"
+    }
+  },
+  "home": {
+    "title": "Dashboard",
+    "weather": "Weather",
+    "forecast": "Forecast",
+    "field_status": "Field Status",
+    "yield_prediction": "Yield Prediction",
+    "autonomous_mode": "Autonomous Mode",
+    "field_control": "Field Control",
+    "gps_recorder": "GPS Recorder",
+    "work_progress": "Work Progress",
+    "battery_status": "Battery Status",
+    "estimated_yield": "Estimated Yield",
+    "seed_remaining": "Seed Remaining",
+    "current_weather": "Current Weather",
+    "weather_forecast": "Weather Forecast",
+    "feels_like": "Feels Like",
+    "humidity": "Humidity",
+    "wind": "Wind",
+    "visibility": "Visibility",
+    "sunrise": "Sunrise",
+    "sunset": "Sunset",
+    "mark_coordinates": "Mark Coordinates"
+  },
+  "navigation": {
+    "home": "Home",
+    "notifications": "Notifications",
+    "account": "Account"
+  },
+  "account": {
+    "title": "Account",
+    "language": "Language",
+    "settings": "Settings",
+    "profile": "Profile",
+    "name": "Name",
+    "location": "Location",
+    "robot_model": "Robot Model",
+    "customer_care": "Customer Care",
+    "email": "Email",
+    "crops": "Crops",
+    "control_mode": "Control Mode",
+    "reset_setup": "Reset Setup"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी (Hindi)",
+    "ta": "தமிழ் (Tamil)",
+    "te": "తెలుగు (Telugu)",
+    "kn": "ಕನ್ನಡ (Kannada)",
+    "ml": "മലയാളം (Malayalam)"
+  }
+}

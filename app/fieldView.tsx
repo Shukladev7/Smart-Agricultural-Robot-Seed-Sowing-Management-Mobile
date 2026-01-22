@@ -29,8 +29,8 @@ export default function FieldViewScreen() {
 
   // sample robot location (NIT Bhopal area)
   const robotLocation = {
-    latitude: 13.051778508101378,
-    longitude: 77.54000010628341,
+    latitude: 23.216783748348114,
+    longitude: 77.40815523102843,
   };
 
   const handleStop = () => {
